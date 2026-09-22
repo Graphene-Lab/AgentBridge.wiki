@@ -28,6 +28,7 @@
 - [README](README)
 - [TTS](TTS)
 - [TUI](TUI)
+- [agent reporting](agent-reporting)
 - [autoupdate](autoupdate)
 - [crash reporting](crash-reporting)
 - [office manager](office-manager)

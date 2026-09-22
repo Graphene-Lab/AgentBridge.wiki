@@ -40,6 +40,7 @@ A series of short guides written in plain language for anyone who uses AgentBrid
 | [Auto-update](autoupdate) | How the automatic update works and what it never touches |
 | [OfficeManager](office-manager) | The 16-bit office view of your agents (served at /OfficeManager) |
 | [Crash reporting](crash-reporting) | Privacy-safe crash diagnostics to the GitHub repository — what is sent and how to disable it |
+| [Agent reporting](agent-reporting) | The agent reports malfunctions and requests features as GitHub issues — no sensitive data, disable anytime |
 | [AIOrchestrator white paper](AIORCHESTRATOR-WHITEPAPER) | Why the AIOrchestrator library model outperforms MCP deployments |
 | [Disclaimer](DISCLAIMER) | Warranty and liability terms, including AI-generated content and autonomous agent actions |
 | [Windows installer](install.ps1) · [Linux/macOS installer](install.sh) | One-line installers for the release archives |
