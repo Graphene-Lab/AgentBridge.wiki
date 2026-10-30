@@ -26,6 +26,7 @@ A series of short guides written in plain language for anyone who uses AgentBrid
 | [Privacy and security](13-Privacy-and-Security) | The sandbox, anonymisation, what leaves your machine |
 | [The agent's memory](14-The-Agents-Memory) | How the assistant remembers your work |
 | [Updates](15-Updates) | How updates work and what they never touch |
+| [Your own AI app](16-Using-AgentBridge-From-Your-Own-AI-App) | Using AgentBridge from Copilot, Claude Desktop or any other MCP client |
 
 ## Guides
 

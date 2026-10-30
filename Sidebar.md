@@ -16,6 +16,7 @@
 - [Privacy and Security](13-Privacy-and-Security)
 - [The Agents Memory](14-The-Agents-Memory)
 - [Updates](15-Updates)
+- [Using AgentBridge From Your Own AI App](16-Using-AgentBridge-From-Your-Own-AI-App)
 
 **Reference**
 
