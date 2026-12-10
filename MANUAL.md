@@ -82,6 +82,7 @@ Run the executable. The console opens the **terminal UI** and the server listens
 | Mode | Command | When to use |
 |---|---|---|
 | Terminal UI (default) | `agent` | interactive use — chat, voice, files |
+| Background | `agent --background` | invisible, with a tray icon that brings it back — the mode of the automatic start |
 | Server only | `agent --headless` | scripts, CI, running as a service |
 | Force UI | `agent --tui` | when the console is not detected as interactive |
 
@@ -303,6 +304,7 @@ see [section 6](#6-connect-a-client-to-localhost)):
 |---|---|---|
 | `/model [name]` | **Switch the LLM provider** | menu when no name given; a context-window guard refuses a switch that would overflow the target model's window. Switches **this chat only** — the default for new chats is configured in Settings → Main settings |
 | `/tools [name]` · `/agent` | **Switch the agent set** | full preset ids: `default-agent` / `web-agent` / `search-agent` / `research-agent` / `document-files` / `spreadsheet-files` / `email-agent` / `office-files` / `multi-files` / `all-files` — different tool sets; bare `/tools` opens the interactive checklist (individual tools; the core tools `FileTool`/`GitTool` are locked and always on — status changeable only via `tools.json` under `PersistentData\`) |
+| `/store [list]` · `/plugins` · `/toolstore` | **Public tool store** | lists the plugin tools that are **not** preinstalled — name, version, installed state and description — from the public catalog; `/store install <name>` downloads the release zip into `Tools/<Tool>/`, the host loads it within 30 s, and `/tools` enables it. A plugin with no release zip (`OdooTool`) is reported with its own installer instead (see [the TUI guide](TUI#tool-store)) |
 | `/taskscheduler [list\|suspend\|reactivate\|remove\|delete\|update\|changeplanning …]` | **Planned work console** | deterministic (never reaches the model): prints the table of scheduled tasks and lets you pause, resume, remove, delete, re-instruction or replan them by id or name — see [the TUI guide](TUI#scheduled-tasks) |
 | `/voice [lang]` | **Voice dictation** | dictates from the server microphone into the input (Windows) |
 | `/tts [text]` | **Text-to-speech** | speaks the last agent reply (or the given text) with Kokoro TTS; WAV playback |
@@ -336,6 +338,12 @@ see [section 6](#6-connect-a-client-to-localhost)):
 > reports), `/tools spreadsheet-files` (Excel), or `/tools office-files` for genuine
 > Microsoft Office files (real `.docx`/`.xlsx`/`.pptx`). See
 > [Creating documents](05-Creating-Documents).
+
+> **Niche tools, installed on request.** A specialised tool — the legal assistant, for
+> example — is not part of the download: it is published in the public catalog
+> `Graphene-Lab/AgentBridge-PluginStore`, and `/store` shows it with its description, its
+> version and whether it is already installed. `/store install <name>` downloads it into
+> `Tools/<Tool>/`, and `/tools` switches it on for the conversation.
 
 ---
 
